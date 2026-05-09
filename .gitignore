@@ -1,0 +1,15 @@
+# Ignore dataset folders to prevent giant Git pushes
+PetImages/
+PetImages.zip
+
+# Python and Jupyter artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Saved models (if you save them later)
+*.h5
+*.keras
+saved_models/
